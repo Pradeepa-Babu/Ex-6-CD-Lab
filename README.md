@@ -13,7 +13,7 @@ To write a program to implement the back end of the compiler.
 5. Target code for the given statement is produced.
 6. Stop the program.
 # PROGRAM
-exp6_0261.c
+exp6_0308.c
 ```
 #include <stdio.h>
 #include <stdlib.h>
